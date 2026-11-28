@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.yurirocha.com">
-    <img src="assets/banner.svg" width="100%" alt="Yuri Rocha. I build real-time robot controllers in C++, interfaces between AI agents and robots, platforms to train and serve AI models, and optimized AI models for edge devices." />
+    <img src="assets/banner.svg" width="100%" alt="Yuri Rocha. I build real-time robot controllers, interfaces between AI agents and robots, platforms to train and serve AI models, and optimized AI models for edge devices." />
   </a>
 </p>
 

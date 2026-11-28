@@ -17,7 +17,7 @@ W, H = 960, 250
 NAME = "Yuri Rocha"
 PREFIX = "I build "
 PHRASES = [
-    "real-time robot controllers in C++",
+    "real-time robot controllers",
     "interfaces between AI agents and robots",
     "platforms to train and serve AI models",
     "optimized AI models for edge devices",
